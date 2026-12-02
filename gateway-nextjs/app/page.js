@@ -104,6 +104,33 @@ export default function Home() {
         >
           Buy Your Books Here!
         </a>
+        <a
+          className="btn btn-buy"
+          href="https://discoverpracticalhomeopathy.com/cool-kids-course/?affiliate=275"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buy COOL KIDS Course Here
+          <span className="btn-sub">Before June 2027</span>
+        </a>
+        <a
+          className="btn btn-buy"
+          href="https://discoverpracticalhomeopathy.com/neqyp/?affiliate=275"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buy MINDFUL Course Here
+          <span className="btn-sub">Before September 2027</span>
+        </a>
+        <a
+          className="btn btn-buy"
+          href="https://discoverpracticalhomeopathy.com/neqyp/?affiliate=275"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Buy PAIN Course Here
+          <span className="btn-sub">Before October 2027</span>
+        </a>
       </div>
 
       <div className="disclaimer-link">
