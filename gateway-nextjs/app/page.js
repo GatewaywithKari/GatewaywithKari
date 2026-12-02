@@ -52,7 +52,7 @@ export default function Home() {
   return (
     <div className="home-page">
       <div className="announcement">
-        Next class: <strong>January 7th, 2027!</strong>
+        Next Study Group: <strong>January 7th, 2027!</strong>
       </div>
 
       <div className="image-page">
@@ -102,7 +102,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Buy Your Books Here!
+          Buy Your Gateway Books Here!
         </a>
         <a
           className="btn btn-buy"

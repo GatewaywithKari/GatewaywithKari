@@ -165,7 +165,9 @@ footer.site a{color:var(--teal-dark);text-decoration:underline;}
 }
 .buy-books .btn{
   width:100%;
-  max-width:320px;
+  max-width:360px;
+  padding-left:20px;
+  padding-right:20px;
 }
 .btn-sub{
   display:block;
